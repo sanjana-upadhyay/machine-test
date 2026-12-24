@@ -1,0 +1,201 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #222;
+}
+
+header {
+  background: #172554;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+button {
+  border: none;
+  padding: 10px 17px;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: .85;
+}
+
+button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.auth-card {
+  background: white;
+  width: 380px;
+  max-width: 92%;
+  margin: 65px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 25px #00000012;
+}
+
+.auth-card h2 {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.auth-card form button,
+.modal form button {
+  padding: 12px;
+}
+
+.auth-card p {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.dashboard {
+  padding: 40px 7%;
+}
+
+.dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-heading p {
+  margin-top: 8px;
+  color: #666;
+}
+
+.welcome {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #0000000d;
+}
+
+.welcome p, .welcome h3 {
+  margin-top: 18px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #eaf0ff;
+}
+
+.edit {
+  background: #0d9488;
+  margin-right: 7px;
+}
+
+.delete {
+  background: #dc2626;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: #0008;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+
+.modal {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 100%;
+}
+
+.modal h2 {
+  margin-bottom: 20px;
+}
+
+.cancel {
+  background: #64748b;
+}
+
+.message {
+  margin: 15px 0;
+  color: #087443;
+}
+
+.error {
+  color: #dc2626;
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 15px;
+  }
+
+  .dashboard {
+    padding: 25px 15px;
+  }
+
+  .dashboard-heading {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  nav {
+    gap: 10px;
+  }
+}
